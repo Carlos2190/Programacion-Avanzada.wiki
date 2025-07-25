@@ -43,6 +43,7 @@ CREATE TABLE nivel_educacion (
   edad INT,
   sexo VARCHAR(10),
   fecha_nac DATE
+  nivel_educacion ADD FOREIGN KEY (persona_id) REFERENCES personas(id);
 );
 
 -- Tabla que almacena datos del matrimonio y divorcio de cada persona
