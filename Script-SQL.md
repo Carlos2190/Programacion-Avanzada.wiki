@@ -1,3 +1,4 @@
+´´´sql
 -- =========================================
 -- Script de creación y carga de datos normalizados
 -- Proyecto de análisis de divorcios en Ecuador
